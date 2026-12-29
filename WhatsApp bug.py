@@ -41,7 +41,7 @@ print(f"""
 {R}║                                                                  ║
 {R}║      {BG}20,000% STRONGER{RS}  ·  {BG}4 HOUR EFFECT{RS}  ·  {BG}100% WORKING{RS}              ║
 {R}║                                                                  ║
-{R}║      {BR}💀 {R}LORD {BR}SATANUS {R}💀 {BR}⁶⁶⁶{R}                                            ║
+{R}║      {BR}💀 {R} LORD {BR}DOOM {R}💀 {BR} ⁰⁰¹{R}                                            ║
 {R}║                                                                  ║
 {R}╚══════════════════════════════════════════════════════════════════╝{RS}
 """)
